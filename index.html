@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#faf7f4">
+<meta name="description" content="عاشور — ملابس بسيطة بجودة تستاهل. اطلب من غير ما تسجل، وطلبك بيوصلك على واتساب.">
+<title>عاشور | ملابس</title>
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top">
+      <span class="brand-mark">A</span>
+      <span class="brand-txt"><b>عاشور</b><small>ملابس بسيطة</small></span>
+    </a>
+    <button class="icon-btn cart-btn" id="openCart" data-act="open-cart" aria-label="افتح السلة">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M6 7h12l1.5 13.5H4.5L6 7Z"/><path d="M9 7V5.5a3 3 0 0 1 6 0V7"/>
+      </svg>
+      <span class="cart-count" id="cartCount" hidden>0</span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <h1>ملابس بسيطة، جودة تستاهل</h1>
+      <p class="hero-sub">قطن مصري ومقاسات مريحة. اختار، حط في السلة، وابعت طلبك على واتساب في دقيقة.</p>
+      <ul class="trust">
+        <li>دفع عند الاستلام</li>
+        <li>شحن لكل المحافظات</li>
+        <li>استبدال خلال ١٤ يوم</li>
+      </ul>
+    </div>
+  </section>
+
+  <nav class="wrap cats" id="cats" aria-label="أقسام المتجر"></nav>
+
+  <section class="wrap">
+    <div class="grid" id="grid" aria-live="polite"></div>
+    <p class="grid-empty" id="gridEmpty" hidden>مفيش منتجات في القسم ده دلوقتي.</p>
+  </section>
+
+  <section class="wrap how">
+    <h2>الطلب بيمشي إزاي؟</h2>
+    <ol class="steps">
+      <li><b>١</b><span>اختار المقاس واللون وحط في السلة.</span></li>
+      <li><b>٢</b><span>اكتب اسمك ورقمك وعنوانك.</span></li>
+      <li><b>٣</b><span>اضغط «إرسال الطلب على واتساب» — الرسالة بتوصلنا كاملة.</span></li>
+    </ol>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-brand">عاشور</p>
+    <p class="foot-note">للتواصل والاستفسار: واتساب <a id="footWa" href="https://wa.me/201012521282" target="_blank" rel="noopener"><span dir="ltr">+20 101 252 1282</span></a></p>
+    <p class="foot-note dim">الصور توضيحية للمنتجات. الألوان والمقاسات المتاحة مكتوبة على كل منتج.</p>
+  </div>
+</footer>
+
+<!-- Product sheet -->
+<div class="backdrop" id="productBackdrop" hidden>
+  <div class="sheet" id="productSheet" role="dialog" aria-modal="true" aria-labelledby="pName"></div>
+</div>
+
+<!-- Cart drawer -->
+<div class="cart-backdrop" id="cartBackdrop" hidden>
+  <aside class="drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+    <header class="drawer-head">
+      <h2 id="cartTitle">السلة</h2>
+      <button class="icon-btn" id="closeCart" data-act="close-cart" aria-label="اقفل السلة">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </header>
+    <div class="drawer-body" id="cartBody"></div>
+    <div class="drawer-foot" id="cartFoot"></div>
+  </aside>
+</div>
+
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script src="app.js"></script>
+</body>
+</html>
